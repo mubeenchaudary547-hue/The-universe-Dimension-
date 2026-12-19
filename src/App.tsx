@@ -42,6 +42,7 @@ import {
 import { PlanetMapPanel } from './components/PlanetMapPanel';
 import { DataNetworkHub, HubTab } from './components/DataNetworkHub';
 import type { SavedResearchRecord, ScienceRecord } from './types/science';
+import { fetchPointElevation, IS_STATIC_PAGES } from './utils/apiConfig';
 
 const MARKERS_KEY = 'cosmos_earth_markers_v1';
 const SAVED_SCIENCE_KEY = 'cosmos_saved_science_v1';
@@ -189,12 +190,8 @@ export default function App() {
 
   const fetchElevation = useCallback(async (coord: GeoPoint) => {
     try {
-      const resp = await fetch(`/api/elevation?lat=${coord.lat}&lon=${coord.lon}`);
-      const data = await resp.json();
-      setEarthElev({
-        elevationM: data.elevationM ?? null,
-        source: data.source || 'Open-Meteo DEM',
-      });
+      const result = await fetchPointElevation(coord.lat, coord.lon);
+      setEarthElev(result);
     } catch {
       setEarthElev({ elevationM: null, source: 'Unavailable offline' });
     }
@@ -262,9 +259,9 @@ export default function App() {
     engineRef.current?.setEarthFocusMarker(earthClick, earthSearchLabel ?? undefined);
   }, [earthClick, earthSearchLabel]);
 
-  // Fetch live ISS status check when viewing Satellites mode
+  // Fetch live ISS status check when viewing Satellites mode (server mode only)
   useEffect(() => {
-    if (mode !== 'satellites') return;
+    if (mode !== 'satellites' || IS_STATIC_PAGES) return;
     fetch('/api/iss')
       .then((r) => r.json())
       .then((d) => setIssLiveInfo({ live: !!d.live, source: d.source, timestamp: d.timestamp }))

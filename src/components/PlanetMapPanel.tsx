@@ -3,6 +3,11 @@ import { Globe, Map, Play, Pause, Sun, Crosshair, ExternalLink } from 'lucide-re
 import { PLANET_MAPS, getPlanetMapById } from '../data/planetMaps';
 import { GeoPoint } from '../types/cosmos';
 import { formatCoord } from '../physics/astroMath';
+import {
+  fetchNasaImages,
+  getGlobalEarthMapUrl,
+  getPlanetMosaicUrl,
+} from '../utils/apiConfig';
 
 interface PlanetMapPanelProps {
   planetId: string;
@@ -44,11 +49,11 @@ export function PlanetMapPanel({
 
   const real2DUrl =
     planet.id === 'earth'
-      ? '/api/science/gibs-map/esri-world-imagery'
+      ? getGlobalEarthMapUrl('esri-world-imagery')
       : planet.id === 'mars'
-      ? '/api/science/planet-map-texture/mars'
+      ? getPlanetMosaicUrl('mars')
       : planet.id === 'moon'
-      ? '/api/science/planet-map-texture/moon'
+      ? getPlanetMosaicUrl('moon')
       : null;
 
   const effective2DUrl =
@@ -57,15 +62,10 @@ export function PlanetMapPanel({
   useEffect(() => {
     let cancelled = false;
     setNasaPhotos([]);
-    fetch(`/api/science/images?q=${encodeURIComponent(`${planet.name} planet`)}`)
-      .then((r) => (r.ok ? r.json() : { records: [] }))
-      .then((data: { records?: Array<{ title?: string; imageUrl?: string }> }) => {
+    fetchNasaImages(`${planet.name} planet`, 3)
+      .then((pics) => {
         if (cancelled) return;
-        const pics = (data.records || [])
-          .filter((rec) => typeof rec.imageUrl === 'string' && rec.imageUrl.startsWith('http'))
-          .slice(0, 3)
-          .map((rec) => ({ title: rec.title || planet.name, url: rec.imageUrl! }));
-        setNasaPhotos(pics);
+        setNasaPhotos(pics.map((p) => ({ title: p.title, url: p.imageUrl })));
       })
       .catch(() => undefined);
     return () => {

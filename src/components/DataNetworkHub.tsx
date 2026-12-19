@@ -33,6 +33,7 @@ import type {
   SourceDiscipline,
   UnifiedSearchResponse,
 } from '../types/science';
+import { getGlobalEarthMapUrl, IS_STATIC_PAGES } from '../utils/apiConfig';
 
 export type HubTab = 'search' | 'registry' | 'ephemeris' | 'earth' | 'ingestion' | 'docs';
 
@@ -170,7 +171,7 @@ export function DataNetworkHub({
   const [convDec, setConvDec] = useState('-29.0078');
 
   useEffect(() => {
-    if (!open) return;
+    if (!open || IS_STATIC_PAGES) return;
     fetch('/api/science/status')
       .then((r) => r.json())
       .then((d) => {
@@ -1069,7 +1070,7 @@ export function DataNetworkHub({
                     >
                       <div className="relative w-full aspect-[2/1] bg-black overflow-hidden border-b border-slate-800">
                         <img
-                          src={`/api/science/gibs-map/${encodeURIComponent(layer.id)}`}
+                          src={getGlobalEarthMapUrl(layer.id)}
                           alt={layer.label}
                           loading="lazy"
                           className="w-full h-full object-cover"

@@ -12,6 +12,7 @@ import {
   QualityPreset,
   ScaleMode,
 } from '../types/cosmos';
+import { getGlobalEarthMapUrl, getPlanetMosaicUrl } from '../utils/apiConfig';
 import {
   EARTH_CITIES,
   MARS_FEATURES,
@@ -1735,13 +1736,14 @@ export class UniverseEngine {
       }
     };
 
-    // Load 4K real Esri World Imagery via our CORS-safe server proxy; fallback to 4K NASA Blue Marble
+    // Load 4K real Esri World Imagery (server proxy or direct CORS on GitHub Pages); fallback to NASA Blue Marble
+    loader.setCrossOrigin('anonymous');
     loader.load(
-      '/api/science/gibs-map/esri-world-imagery',
+      getGlobalEarthMapUrl('esri-world-imagery'),
       applyTex,
       undefined,
       () => {
-        loader.load('/api/science/gibs-map/blue-marble-bathy', applyTex, undefined, () => {
+        loader.load(getGlobalEarthMapUrl('blue-marble-bathy'), applyTex, undefined, () => {
           // Silent graceful fallback to procedural PBR globe
         });
       }
@@ -1767,15 +1769,16 @@ export class UniverseEngine {
       return;
     }
     const urlMap: Record<string, string> = {
-      earth: '/api/science/gibs-map/esri-world-imagery',
-      mars: '/api/science/planet-map-texture/mars',
-      moon: '/api/science/planet-map-texture/moon',
+      earth: getGlobalEarthMapUrl('esri-world-imagery'),
+      mars: getPlanetMosaicUrl('mars'),
+      moon: getPlanetMosaicUrl('moon'),
     };
     const url = urlMap[id];
     if (!url || this.realPlanetMapLoading.has(id)) return;
     this.realPlanetMapLoading.add(id);
 
     const loader = new THREE.TextureLoader();
+    loader.setCrossOrigin('anonymous');
     loader.load(
       url,
       (tex) => {
@@ -1818,9 +1821,10 @@ export class UniverseEngine {
     }
 
     const loader = new THREE.TextureLoader();
+    loader.setCrossOrigin('anonymous');
     return new Promise((resolve) => {
       loader.load(
-        `/api/science/gibs-map/${encodeURIComponent(layerId)}`,
+        getGlobalEarthMapUrl(layerId),
         (tex) => {
           if (this.disposed || token !== this.earthGibsRequestToken) {
             tex.dispose();

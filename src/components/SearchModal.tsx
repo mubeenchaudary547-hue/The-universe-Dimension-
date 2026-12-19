@@ -8,6 +8,11 @@ import {
 } from '../data/catalog';
 import { SATELLITE_CATALOG } from '../data/satellites';
 import { CosmosMode } from '../types/cosmos';
+import {
+  fetchGeocodePlaces,
+  fetchNasaImages,
+  getRegionalSatelliteTileUrl,
+} from '../utils/apiConfig';
 
 export interface SearchResultItem {
   id: string;
@@ -108,28 +113,14 @@ export function SearchModal({
     setLoadingLive(true);
     const timer = window.setTimeout(() => {
       Promise.all([
-        fetch(`/api/geocode?q=${encodeURIComponent(q)}`)
-          .then((r) => (r.ok ? r.json() : { results: [] }))
-          .catch(() => ({ results: [] })),
-        fetch(`/api/science/images?q=${encodeURIComponent(q)}`)
-          .then((r) => (r.ok ? r.json() : { records: [] }))
-          .catch(() => ({ records: [] })),
+        fetchGeocodePlaces(q).catch(() => []),
+        fetchNasaImages(q, 4).catch(() => []),
       ])
-        .then(
-          ([geo, imgs]: [
-            { results?: LivePlaceResult[] },
-            { records?: Array<{ title?: string; imageUrl?: string }> }
-          ]) => {
-            if (cancelled) return;
-            setLivePlaces((geo.results || []).slice(0, 3));
-            setNasaPreviews(
-              (imgs.records || [])
-                .filter((r) => typeof r.imageUrl === 'string' && r.imageUrl.startsWith('http'))
-                .slice(0, 4)
-                .map((r) => ({ title: r.title || q, imageUrl: r.imageUrl! }))
-            );
-          }
-        )
+        .then(([geoResults, imgResults]) => {
+          if (cancelled) return;
+          setLivePlaces(geoResults.slice(0, 3));
+          setNasaPreviews(imgResults.map((r) => ({ title: r.title, imageUrl: r.imageUrl })));
+        })
         .finally(() => {
           if (!cancelled) setLoadingLive(false);
         });
@@ -188,7 +179,7 @@ export function SearchModal({
                   >
                     <div className="relative w-16 h-11 rounded overflow-hidden border border-slate-700 bg-black shrink-0">
                       <img
-                        src={`/api/science/earth-satellite-tile?lat=${p.lat.toFixed(4)}&lon=${p.lon.toFixed(4)}&span=0.25`}
+                        src={getRegionalSatelliteTileUrl(p.lat, p.lon, 0.25)}
                         alt={p.name}
                         className="w-full h-full object-cover"
                       />

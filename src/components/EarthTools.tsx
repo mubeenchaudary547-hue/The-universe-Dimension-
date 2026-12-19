@@ -8,6 +8,11 @@ import {
   geodesicDistanceKm,
   sphericalPolygonAreaKm2,
 } from '../physics/astroMath';
+import {
+  fetchGeocodePlaces,
+  getRegionalLabelsTileUrl,
+  getRegionalSatelliteTileUrl,
+} from '../utils/apiConfig';
 
 interface EarthToolsProps {
   hoverCoord: GeoPoint | null;
@@ -99,10 +104,9 @@ export function EarthTools({
     if (!q) return;
     setSearching(true);
     try {
-      const resp = await fetch(`/api/geocode?q=${encodeURIComponent(q)}`);
-      const data = await resp.json();
-      if (Array.isArray(data.results) && data.results.length > 0) {
-        setSearchResults(data.results);
+      const results = await fetchGeocodePlaces(q);
+      if (results.length > 0) {
+        setSearchResults(results);
       } else {
         const local = EARTH_CITIES.filter(
           (c) =>
@@ -194,8 +198,8 @@ export function EarthTools({
           const maxLat = lastClickCoord.lat + satSpan / 2;
           const minLon = lastClickCoord.lon - spanLon / 2;
           const maxLon = lastClickCoord.lon + spanLon / 2;
-          const satTileUrl = `/api/science/earth-satellite-tile?lat=${lastClickCoord.lat.toFixed(5)}&lon=${lastClickCoord.lon.toFixed(5)}&span=${satSpan}`;
-          const lblTileUrl = `/api/science/earth-labels-tile?lat=${lastClickCoord.lat.toFixed(5)}&lon=${lastClickCoord.lon.toFixed(5)}&span=${satSpan}`;
+          const satTileUrl = getRegionalSatelliteTileUrl(lastClickCoord.lat, lastClickCoord.lon, satSpan);
+          const lblTileUrl = getRegionalLabelsTileUrl(lastClickCoord.lat, lastClickCoord.lon, satSpan);
           const visibleSaved = markers.filter(
             (m) => m.lat >= minLat && m.lat <= maxLat && m.lon >= minLon && m.lon <= maxLon
           );

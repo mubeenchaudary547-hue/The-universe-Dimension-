@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { X, ChevronDown, ChevronRight, Scale, Crosshair, Calculator, Map } from 'lucide-react';
 import { CelestialObject } from '../types/cosmos';
 import { getPlanetMapById } from '../data/planetMaps';
+import { fetchNasaImages } from '../utils/apiConfig';
 
 interface InfoDrawerProps {
   object: CelestialObject | null;
@@ -37,19 +38,10 @@ export function InfoDrawer({
       object.category === 'Planet' || object.category === 'Dwarf Planet'
         ? `${object.name} planet`
         : object.name;
-    fetch(`/api/science/images?q=${encodeURIComponent(queryTerm)}`)
-      .then((r) => (r.ok ? r.json() : { records: [] }))
-      .then((data: { records?: Array<{ title?: string; imageUrl?: string; subtitle?: string; provenance?: { sourceOrg?: string } }> }) => {
+    fetchNasaImages(queryTerm, 4)
+      .then((list) => {
         if (cancelled) return;
-        const list = (data.records || [])
-          .filter((rec) => typeof rec.imageUrl === 'string' && rec.imageUrl.startsWith('http'))
-          .slice(0, 4)
-          .map((rec) => ({
-            title: rec.title || object.name,
-            url: rec.imageUrl!,
-            credit: rec.subtitle || rec.provenance?.sourceOrg || 'NASA Image & Video Library',
-          }));
-        setNasaPhotos(list);
+        setNasaPhotos(list.map((p) => ({ title: p.title, url: p.imageUrl, credit: p.credit })));
       })
       .catch(() => undefined)
       .finally(() => {
