@@ -1,0 +1,6 @@
+{
+  "name": "COSMOS: Beyond Infinity",
+  "description": "Interactive 3D universe exploration platform spanning the observable universe, solar system, Earth, Mars, black holes, 4D spacetime, satellites, Voyager trajectories, and physics calculations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

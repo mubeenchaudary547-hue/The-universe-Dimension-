@@ -1,0 +1,823 @@
+अब मुझे बिल्कुल समझ आ गया है कि तुम किस प्रकार की वेबसाइट बनाना चाहते हो। तुम केवल एक 3D Space Website नहीं बनाना चाहते, बल्कि एक ऐसा **Interactive Digital Universe Explorer** बनाना चाहते हो जिसमें यूज़र ब्रह्मांड के सबसे बड़े स्तर से लेकर पृथ्वी के किसी शहर, किसी ग्रह की सतह और अंतरिक्ष में मौजूद वैज्ञानिक मिशनों तक स्वतंत्र रूप से घूम सके।
+
+मेरे हिसाब से इसका नाम **COSMOS: Beyond Infinity** होना चाहिए।
+
+और एक बात: इसे सामान्य HTML/CSS की वेबसाइट की तरह नहीं बनाना चाहिए। इसे एक प्रोफेशनल 3D Scientific Simulation Platform की तरह बनाना चाहिए।
+
+# **1. वेबसाइट का مکمل تصور**
+
+[Hubble Ultra Deep Field - NASA Science](https://images.openai.com/static-rsc-4/pwRugLKd57OcvfZuStPZftbLrZVmZAvxC1v8NK1e3UqSLTtaDUV0SAMY7xwFT3gS0yJRh8-GaH5gH0GJ3gABv0AzatKLv7PCpKQgiVFjmZT4ww9T-CJTxQEfgLhNOKsadiuj6sMQyOPAsCgxagbwbEvWV3XOe9skwyACOUG9Ia0?purpose=inline)
+
+[science.nasa.gov](https://science.nasa.gov/asset/hubble/hubble-ultra-deep-field-3/?utm_source=chatgpt.com)
+
+**01. The Observable Universe**
+
+پورا observable universe، galaxies، nebulae، cosmic structures اور stars۔ Zoom کرنے پر اگلی سطح کھل جائے۔
+
+[Discovering the Building Blocks of the Milky Way: An Inside Look | Spectroscopy Online](https://images.openai.com/static-rsc-4/SEGe32UfcWygb5QDdcJej94pPMNxiAvK5-TPi8xjApNlWmQ6wixa_xnVjAFxHm_XyA6DFzU4bTLgtwFMAHnTQVXqElBwBG653qxKDESOYNhiOZ1fQK9q49E86nxtUQ0qgy5hef6uYQR6fe_b7Tb28i3ELeGcIhtOrGM6Sm6YLas?purpose=inline)
+
+[spectroscopyonline.com](https://www.spectroscopyonline.com/view/discovering-the-building-blocks-of-the-milky-way-an-inside-look?utm_source=chatgpt.com)
+
+**02. Galaxies**
+
+Milky Way، Andromeda اور دوسری معروف galaxies۔ ہر galaxy کے stars اور solar systems کی معلومات۔
+
+[Photorealistic Solar System 8k Textures 3D Model | Fab](https://images.openai.com/static-rsc-4/2M7gm6FnHiGARuY6EYVT22Zqro_hStxu64_xCzNqTDA07k3gSjUPGCYefLB1e0MTIZBvAwKsQUInP1IsyUoFqcWPhf8b1kdsKVg8eis1BjYHoewht5PCCux1qHSwvtjwPBHGxlC-1rJU2bxxOnmFwE8jUMJWZqAtQlqn-WzHZU4?purpose=inline)
+
+[fab.com](https://www.fab.com/listings/0d65378c-1615-4f65-98d1-1c00d3597f01?lang=pt-br\&utm_source=chatgpt.com)
+
+**03. Solar System**
+
+Sun، Mercury، Venus، Earth، Mars، Jupiter، Saturn، Uranus اور Neptune۔ حقیقی نسبتوں کے مطابق rotation اور orbital motion۔
+
+[Blue marble - NASA Science](https://images.openai.com/static-rsc-4/uPLCb99RMVxduAEB0q5yGNIx9-q-m9DYMiVd6bf9S_L0vc4zgHaK5yNaoRqIYV5ctaldUrG_xhNw0UL-9TW7RDFx-co5Gux7PgCSCopPgh3YuiyX446WBn2hA-DtWn2j93PB8yg_wgMwjKqqt7teYNT50_eiuMpgL-PVqmVRGcw?purpose=inline)
+
+[science.nasa.gov](https://science.nasa.gov/resource/blue-marble/?utm_source=chatgpt.com)
+
+**04. Earth Explorer**
+
+زمین پر مکمل 3D navigation، continents، oceans، countries، cities، terrain، satellite imagery اور custom location marking۔
+
+[The Martian: See the Real Locations Visited in the Book | TIME](https://images.openai.com/static-rsc-4/WBrjnYWafpyFQlheKdyM0Uec1ZIOHJ6DVC5Ul2xIsGouK_1_5RvrY0lV2SAU8pNc-RIFBWejQPJU8IHGTf9CNnpL3We_80FC5T5OHn7GR6CFmFJ5kcDqEv_K7JxT5mOdmvSCyw0ex3I5jksyVYwO3j9OTwzAtqhaqQYoSXaLIBQ?purpose=inline)
+
+[time.com](https://time.com/4062218/mars-the-martian-real-locations/?utm_source=chatgpt.com)
+
+**05. Planetary Surface Explorer**
+
+Mars اور دوسرے celestial bodies کی سطح پر exploration، terrain، craters، mountains اور scientific points of interest۔
+
+[Black Hole Week - NASA Science](https://images.openai.com/static-rsc-4/-iJWp68LpmkhhiI4QhIqfAVLy5c-c8oJh5dFi_CD6Qu03Zf1R4qEUSsfOhkAc4yEJ5_3VYYaBRp-Z4YKCQ8RoGc0Cjv8uHP-oE1WtfzeXlGDlc8Y1QfhemNOXxYhQMscs_pAHcJTVIhIUeCLW-6mchFbwCt8RBBYrlP8y9oskK0?purpose=inline)
+
+[science.nasa.gov](https://science.nasa.gov/universe/black-hole-week/?utm_source=chatgpt.com)
+
+**06. Black Holes & Wormholes**
+
+Black hole، accretion disk، gravitational lensing، event horizon، spacetime curvature اور theoretical wormhole simulations۔
+
+[Voyager spacecraft | ESO Supernova](https://images.openai.com/static-rsc-4/58ErTJU1BZlWk0YMoIaws9jY_3P_uAkV3XXLhaj0_xTi3kL_pabMzVs1atu8xYtr1PWrhlQWvLfoxhrC5z4O6Kj8cSIOClV_lPrBxcO3uI-Wq7ZE5DF-uy2qWGnfiKYn04LORE4lpgrALLDjya5yA4XqjrgLsIVTzTBZjlj7KHw?purpose=inline)
+
+[supernova.eso.org](https://supernova.eso.org/exhibition/images/voyager1-ai-cc/?utm_source=chatgpt.com)
+
+**07. Space Missions**
+
+Voyager 1، Voyager 2، Hubble، James Webb، ISS اور معروف satellites۔ ان کے mission paths اور معلومات۔
+
+# **2. میری تجویز کردہ ٹیکنالوجیز**
+
+اس لیول کے پروجیکٹ کے لیے میں یہ ٹیکنالوجیز استعمال کروں گا:
+
+| Technology         | استعمال                                   |
+| ------------------ | ----------------------------------------- |
+| React + TypeScript | Main application                          |
+| Three.js           | 3D universe and planets                   |
+| React Three Fiber  | React-based 3D rendering                  |
+| CesiumJS           | Realistic Earth and geographic navigation |
+| WebGL / WebGPU     | High-performance graphics                 |
+| NASA APIs          | Scientific data and imagery               |
+| NASA SPICE         | Spacecraft and planetary geometry         |
+| Astronomy Engine   | Astronomical calculations                 |
+| Tailwind CSS       | Professional interface                    |
+| Node.js            | Backend services                          |
+| PostgreSQL         | Saved locations and user data             |
+
+**اہم بات:** پورے universe کی ہر جگہ کی حقیقی high-resolution تصاویر موجود نہیں ہیں۔ اس لیے جہاں حقیقی سائنسی ڈیٹا دستیاب ہو وہاں وہی استعمال کرنا ہے، اور جہاں ڈیٹا دستیاب نہ ہو وہاں واضح طور پر scientific visualization دکھانی ہے، فرضی چیز کو حقیقی دریافت بنا کر نہیں دکھانا۔
+
+# **3. Complete Master Prompt**
+
+اب میں تمہیں ایک ایسا Master Prompt دے رہا ہوں جسے تم کسی advanced AI coding agent میں استعمال کر سکتے ہو۔ اس میں صرف وہ features نہیں جو تم نے بتائے، بلکہ architecture، physics، graphics، navigation، scientific accuracy اور professional UI بھی شامل ہیں۔
+
+# PROJECT: COSMOS — BEYOND INFINITY
+
+## Build a Professional, Photorealistic, Interactive 3D Universe Exploration Platform
+
+Act as a senior full-stack developer, scientific visualization engineer, 3D graphics specialist, astronomy researcher, UI/UX architect, and physics simulation engineer.
+
+Your task is to design and develop an extremely advanced, professional-grade, interactive 3D universe exploration platform named:
+
+**COSMOS: BEYOND INFINITY**
+
+This must not look like a basic educational website, a cartoon space game, or a simple collection of rotating planets.
+
+It must feel like a combination of NASA scientific visualization, Google Earth, a professional astronomical observatory, and an interactive space exploration simulator.
+
+The application must be visually stunning, scientifically responsible, interactive, responsive, and technically well-engineered.
+
+---
+
+# 1. MAIN UNIVERSE EXPERIENCE
+
+Create a fully interactive 3D universe environment.
+
+The user must be able to navigate through multiple astronomical scales:
+
+Observable Universe → Galaxy Clusters → Galaxies → Stars → Solar Systems → Planets → Moons → Planetary Surfaces.
+
+Implement smooth, continuous camera transitions between these levels.
+
+Requirements:
+
+- Free camera movement.
+- Smooth zoom in and zoom out.
+- Mouse drag rotation.
+- Scroll-wheel zoom.
+- Double-click to focus an astronomical object.
+- Camera focus and follow modes.
+- Reset camera functionality.
+- Object selection.
+- Search for celestial objects.
+- Context-sensitive information panels.
+- Smooth transitions between astronomical scales.
+- A visible navigation breadcrumb showing the user's current position.
+
+Do not create fake astronomical objects and label them as real discoveries.
+
+Use scientifically supported astronomical catalogs and datasets wherever available.
+
+---
+
+# 2. OBSERVABLE UNIVERSE AND GALAXIES
+
+Build a detailed universe visualization containing:
+
+- Observable universe.
+- Cosmic web.
+- Galaxy clusters.
+- Milky Way.
+- Andromeda Galaxy.
+- Other documented galaxies.
+- Nebulae.
+- Star clusters.
+- Famous astronomical objects.
+- Black holes with documented observational evidence.
+
+For every selected object, display:
+
+- Official name.
+- Object classification.
+- Distance from Earth.
+- Estimated dimensions.
+- Discovery information.
+- Scientific description.
+- Available astronomical imagery.
+- Relevant references and data sources.
+
+Provide a galaxy exploration mode with realistic spiral structures, stars, dust lanes, and galactic centers.
+
+Use scientifically appropriate visualizations instead of arbitrary decorative galaxy models.
+
+---
+
+# 3. REALISTIC SOLAR SYSTEM
+
+Create a complete 3D Solar System.
+
+Include:
+
+1. Sun
+2. Mercury
+3. Venus
+4. Earth
+5. Mars
+6. Jupiter
+7. Saturn
+8. Uranus
+9. Neptune
+
+Also include:
+
+- Earth's Moon.
+- Jupiter's major moons.
+- Saturn's major moons.
+- Other documented planetary moons.
+- Asteroid belt.
+- Kuiper Belt.
+- Dwarf planets.
+- Comets.
+
+Planet requirements:
+
+- High-resolution surface textures.
+- Realistic spherical geometry.
+- Physically appropriate surface colors.
+- Planetary rotation.
+- Axial tilt.
+- Orbital inclination.
+- Orbital eccentricity.
+- Day/night cycles.
+- Realistic lighting.
+- Shadows.
+- Atmospheric scattering where applicable.
+- Ring systems for Saturn and other applicable objects.
+
+The Sun must have realistic solar surface visualization and illumination.
+
+Jupiter must have recognizable cloud bands and the Great Red Spot.
+
+Saturn must have a detailed ring system.
+
+Earth must have realistic oceans, continents, clouds, atmosphere, and night lights where suitable datasets are available.
+
+IMPORTANT:
+
+Do not rotate planets like flat objects or elliptical discs.
+
+Use proper 3D spherical geometry and appropriate rotation axes.
+
+Implement actual astronomical orbital calculations where possible.
+
+Use time controls to accelerate, pause, reverse, and observe planetary motion.
+
+Provide two viewing modes:
+
+A. Scientifically scaled mode.
+
+B. Presentation mode with adjusted distances and sizes for better visibility.
+
+Clearly indicate when the visual scale has been adjusted.
+
+---
+
+# 4. REALISTIC EARTH EXPLORER
+
+This is one of the most important modules.
+
+Create an advanced interactive Earth environment comparable to Google Earth.
+
+Use CesiumJS and suitable satellite imagery and terrain datasets.
+
+Features:
+
+- Realistic 3D globe.
+- Satellite imagery.
+- Terrain elevation.
+- Mountains.
+- Oceans.
+- Rivers.
+- Countries.
+- Borders.
+- Cities.
+- Roads where datasets are available.
+- Buildings where 3D coverage exists.
+- Geographic coordinates.
+- Latitude and longitude.
+- Altitude.
+- Terrain information.
+
+Allow users to navigate to:
+
+- New York.
+- London.
+- Paris.
+- Lahore.
+- Tokyo.
+- Dubai.
+- Other locations around the world.
+
+Allow the user to:
+
+- Search for any geographic location.
+- Click anywhere on Earth.
+- Place custom markers.
+- Save locations.
+- Rename markers.
+- Add descriptions.
+- Measure distances.
+- Measure areas.
+- Calculate coordinates.
+- Create routes.
+- Display elevation.
+- Display geographic information.
+
+Include a measurement tool supporting:
+
+- Distance between two points.
+- Multi-point distance.
+- Area calculation.
+- Height/elevation.
+- Geographic coordinates.
+
+Use appropriate geodesic calculations rather than simple screen-space measurements.
+
+---
+
+# 5. MARS EXPLORATION
+
+Build a dedicated Mars exploration environment.
+
+Include:
+
+- High-resolution Mars globe.
+- Realistic surface textures.
+- Olympus Mons.
+- Valles Marineris.
+- Gale Crater.
+- Jezero Crater.
+- Polar ice caps.
+- Surface elevation.
+- Terrain visualization.
+- Documented landing sites.
+
+Provide a Mars surface navigation system.
+
+Allow users to click locations and obtain:
+
+- Coordinates.
+- Elevation.
+- Terrain information.
+- Geological description.
+- Mission-related information.
+
+Include historical Mars missions:
+
+- Viking.
+- Pathfinder.
+- Spirit.
+- Opportunity.
+- Curiosity.
+- Perseverance.
+- Ingenuity.
+
+Show actual mission locations and documented routes where data is available.
+
+---
+
+# 6. BLACK HOLES AND SPACETIME
+
+Create a dedicated Black Hole Exploration module.
+
+Include scientifically motivated visualizations of:
+
+- Event horizon.
+- Accretion disk.
+- Gravitational lensing.
+- Photon sphere.
+- Relativistic effects.
+- Spacetime curvature.
+- Light bending.
+- Gravitational time dilation.
+
+Include famous documented black holes:
+
+- Sagittarius A\*.
+- M87\*.
+
+Create an interactive black hole visualization.
+
+When the user approaches the black hole:
+
+- Show gravitational lensing.
+- Display the accretion disk.
+- Explain the event horizon.
+- Demonstrate how light paths are affected.
+- Show a scientifically appropriate spacetime visualization.
+
+Create a separate theoretical wormhole module.
+
+Explain:
+
+- Einstein-Rosen bridges.
+- General relativity.
+- Theoretical spacetime shortcuts.
+- The distinction between mathematical solutions and observed astronomical phenomena.
+
+Do not claim that traversable wormholes have been discovered.
+
+---
+
+# 7. FOUR-DIMENSIONAL SPACETIME VISUALIZATION
+
+Create an advanced educational visualization of four-dimensional spacetime concepts.
+
+Include:
+
+- Three spatial dimensions.
+- Time as the fourth coordinate.
+- 4D coordinate visualization.
+- Tesseract wireframe.
+- Rotating hypercube.
+- 3D projections of 4D structures.
+- Spacetime diagrams.
+- Light cones.
+- Gravitational curvature visualization.
+
+When entering the black hole educational simulation, provide a separate 4D mathematical visualization mode.
+
+Allow users to rotate and inspect the projected tesseract.
+
+Explain the mathematical limitations of representing four spatial dimensions in a 3D display.
+
+Do not represent a fictional interpretation as established black hole physics.
+
+---
+
+# 8. SATELLITES AND SPACECRAFT TRACKING
+
+Create a dedicated satellite tracking environment.
+
+Include famous and scientifically significant satellites and spacecraft:
+
+- International Space Station.
+- Hubble Space Telescope.
+- James Webb Space Telescope.
+- Landsat.
+- GPS satellites.
+- NOAA satellites.
+- Terra.
+- Aqua.
+- Sentinel satellites.
+
+Display:
+
+- Orbital paths.
+- Orbital altitude.
+- Orbital inclination.
+- Orbital period.
+- Current or last available position.
+- Mission information.
+- Launch date.
+- Operational status.
+
+Use reliable orbital elements and propagate satellite positions using appropriate orbital mechanics.
+
+Clearly distinguish between live tracking, last-known positions, and historical trajectories.
+
+Include a satellite selection menu.
+
+When the user selects a satellite, highlight its orbit around Earth.
+
+---
+
+# 9. VOYAGER 1 AND VOYAGER 2
+
+Create a dedicated Voyager mission exploration section.
+
+Include:
+
+- Voyager 1.
+- Voyager 2.
+- Launch information.
+- Mission timeline.
+- Planetary encounters.
+- Interstellar mission.
+- Scientific discoveries.
+- Spacecraft information.
+- Current or latest documented distance from Earth.
+
+Display their historical trajectories.
+
+Allow the user to click Voyager 1 or Voyager 2 and follow their mission path through space.
+
+Use verified trajectory data and distinguish historical paths from predicted or extrapolated positions.
+
+Include interactive educational explanations of their missions.
+
+---
+
+# 10. SPACE TELESCOPES AND OBSERVATORIES
+
+Include:
+
+- Hubble Space Telescope.
+- James Webb Space Telescope.
+- Chandra X-ray Observatory.
+- Spitzer Space Telescope.
+- Kepler Space Telescope.
+- TESS.
+
+Provide:
+
+- Telescope information.
+- Launch dates.
+- Observation missions.
+- Scientific discoveries.
+- Famous images.
+- Wavelength information.
+- Available orbital information.
+
+Allow users to open real astronomical images from credible sources.
+
+---
+
+# 11. PHYSICS AND SCIENTIFIC CALCULATOR
+
+Create an integrated scientific calculation system.
+
+Include:
+
+- Newton's law of gravitation.
+- Orbital velocity.
+- Escape velocity.
+- Gravitational acceleration.
+- Kepler's laws.
+- Orbital period.
+- Distance calculations.
+- Light travel time.
+- Mass and density.
+- Time dilation.
+- Schwarzschild radius.
+- Planetary rotation calculations.
+- Basic relativistic calculations.
+
+Allow the user to select a planet or astronomical object and calculate relevant physical properties.
+
+Every calculator must provide:
+
+1. Input fields.
+2. Correct units.
+3. Mathematical formula.
+4. Calculation steps.
+5. Final result.
+6. Explanation of the result.
+
+Use appropriate SI units and clearly state assumptions.
+
+Do not present simplified Newtonian calculations as exact relativistic results.
+
+---
+
+# 12. INTERACTIVE INFORMATION SYSTEM
+
+Whenever the user selects an astronomical object, open a professional information panel.
+
+Display:
+
+- Name.
+- Category.
+- Scientific description.
+- Dimensions.
+- Mass.
+- Distance.
+- Temperature where applicable.
+- Rotation period.
+- Orbital period.
+- Discovery information.
+- Interesting scientific facts.
+- Images.
+- Data sources.
+
+Use expandable sections.
+
+Include an option to compare two planets, stars, galaxies, or other objects.
+
+---
+
+# 13. PROFESSIONAL USER INTERFACE
+
+The design must look like a premium scientific exploration platform.
+
+Visual direction:
+
+- Deep black space background.
+- Realistic astronomical imagery.
+- Subtle glassmorphism.
+- Minimalist controls.
+- Professional typography.
+- High-quality icons.
+- Smooth animations.
+- Elegant side panels.
+- Floating navigation controls.
+- Scientific instrument-inspired UI.
+
+Create:
+
+- Main navigation bar.
+- Search system.
+- Object information panel.
+- Bottom navigation controls.
+- Timeline.
+- Physics calculator panel.
+- Measurement tools.
+- Layer management.
+- Settings panel.
+- Fullscreen mode.
+
+Do not overcrowd the screen.
+
+The 3D environment must remain the main focus.
+
+---
+
+# 14. TECHNICAL ARCHITECTURE
+
+Recommended stack:
+
+Frontend:
+
+- React.
+- TypeScript.
+- Vite.
+- Three.js.
+- React Three Fiber.
+- CesiumJS.
+- Tailwind CSS.
+
+Backend:
+
+- Node.js.
+- Appropriate API services.
+
+Scientific data:
+
+- NASA APIs.
+- NASA SPICE datasets.
+- JPL Horizons.
+- JPL Small-Body Database.
+- ESA datasets.
+- USGS planetary datasets.
+- OpenStreetMap where appropriate.
+
+Use modular architecture.
+
+Separate:
+
+- Universe engine.
+- Galaxy renderer.
+- Solar system engine.
+- Earth explorer.
+- Mars explorer.
+- Black hole simulator.
+- Satellite tracking.
+- Mission explorer.
+- Physics engine.
+- Data services.
+- User interface.
+
+Use TypeScript types and clean reusable components.
+
+---
+
+# 15. GRAPHICS AND PERFORMANCE
+
+The graphics must be as realistic as possible.
+
+Use:
+
+- Physically based rendering.
+- High-resolution textures.
+- HDR lighting.
+- Atmospheric scattering.
+- Realistic shadows.
+- Normal maps.
+- Roughness maps.
+- Displacement maps where appropriate.
+- Environment mapping.
+- Level of Detail (LOD).
+- Texture streaming.
+- Frustum culling.
+- Efficient geometry management.
+
+Use progressive loading.
+
+Do not load every high-resolution planetary texture simultaneously.
+
+Optimize for modern desktop GPUs while providing fallback settings for less powerful devices.
+
+Include quality settings:
+
+- Low.
+- Medium.
+- High.
+- Ultra.
+
+---
+
+# 16. DATA ACCURACY AND SCIENTIFIC INTEGRITY
+
+Scientific accuracy is essential.
+
+Use documented scientific sources.
+
+Never invent:
+
+- Planetary coordinates.
+- Satellite positions.
+- Spacecraft trajectories.
+- Astronomical measurements.
+- Scientific discoveries.
+
+Show the data source and timestamp where relevant.
+
+If real-time information is unavailable, clearly display the last available data time.
+
+Separate observed facts, mathematical models, simulations, and theoretical concepts.
+
+---
+
+# 17. DEVELOPMENT AND DELIVERY REQUIREMENTS
+
+Do not build the entire application as one giant unmaintainable file.
+
+Develop it as a professional full-stack project.
+
+Provide:
+
+- Complete project folder structure.
+- All source files.
+- Installation instructions.
+- Environment variable examples.
+- API integration instructions.
+- Run commands.
+- Error handling.
+- Loading states.
+- Responsive layout.
+- Reusable components.
+
+Build the project in clearly defined phases:
+
+Phase 1: Professional interface and universe navigation.
+
+Phase 2: Solar system and planetary rendering.
+
+Phase 3: Earth explorer with satellite imagery.
+
+Phase 4: Mars exploration.
+
+Phase 5: Black holes and spacetime simulations.
+
+Phase 6: Satellite and spacecraft tracking.
+
+Phase 7: Physics calculations.
+
+Phase 8: Data integration and optimization.
+
+Phase 9: Final quality assurance.
+
+Do not provide fake functionality or buttons that do nothing.
+
+Every visible interactive control must work.
+
+Start by designing the complete architecture and implementing a fully functional first version.
+
+The final goal is to create an extraordinary scientific exploration platform that allows a user to experience the universe from the cosmic scale down to individual geographic locations on Earth.
+
+**The experience should feel like exploring the universe through a professional scientific instrument, not playing a cartoon space game.**
+
+# **4. کچھ اضافی فیچرز جو میں ضرور شامل کرنا چاہوں گا**
+
+یہ features تمہاری ویب سائٹ کو مزید خاص بنا سکتے ہیں:
+
+[When Do the Planets Align? Planet Parade Dates (2026–2027)](https://images.openai.com/static-rsc-4/eTMW6_ig_oMgWAUagPQ6SwgtrZuW-H0C_5O-EVnksw5woUsw31OsqWFDP4KEVDassrbGvA5CXLQBW7WAl10TTWaqH4Quz3iJxeIpt774lUIdWX6nLivL9DoilvIcR_uTT-kpwcFDyg_IIzvI92P2m_j5ERy2bjMPW6TfNpmIVZU?purpose=inline)
+
+**Time Machine Mode**
+
+سال تبدیل کرکے دیکھ سکو کہ کسی مخصوص تاریخ پر planets اور moons کی positions کیا تھیں یا مستقبل میں کیا ہوں گی۔
+
+[Astronaut Photo ISS050-E-29655 USA-NEW YORK](https://images.openai.com/static-rsc-4/gEzprqGTQzO3TUBuShBJIISPfHB24at_0FNQqRJABNoyBTtCE7XDrWIVLoJutkEtEMvvEN_MbO8XQw-X6Kggi9K8g2eSsAA9GUF6Ee82ben6MO_awvvLWwIh03KIboWj6jRrMgcEOHe9_Uo6rqCWjyDqjFgH8zjoF6hNUZJjQyI?purpose=inline)
+
+**Earth Night & Day Simulator**
+
+زمین کو گھما کر دیکھو کہ مختلف ممالک میں دن اور رات کس طرح تبدیل ہوتے ہیں۔
+
+[ESA - Galaxies in a cosmic house of mirrors](https://images.openai.com/static-rsc-4/wdHDS1vsv4BfKOqxqO-nbTva7uZfeucHJDRhrbk_IxM8tEtraB2AVs8zwRT3FrklBAnhmSX-ftkQmQHgppBlgQLslT7MKWZ_TUfT2aBUa6YsSFr34G24L92eR4j4YpqdQgpmSqxh_mMqXwo2F3aptHXi4Y4FfCtIDJcb9BAv0GA?purpose=inline)
+
+**Gravity Simulator**
+
+مختلف masses تبدیل کرکے دیکھو کہ gravitational field اور orbital motion کیسے بدلتی ہے۔
+
+[Voyager Heliophysics Resources - NASA Science](https://images.openai.com/static-rsc-4/E8EpbqlpgbaAcGf98oPYsLG2XOPGtnUuGJcaOfag5wtNzQP2tnBd3NhHVGcja9AC7KiJ6uxqdFzrNn7JdNeazm1grWjdFZ8XIpwewvyPA1u_db9Ql0iaSmDcQJtFE6Z4cJxqOUpcc2QpErGPSXpssLjIz1MVBfh8uA909gMGYhE?purpose=inline)
+
+**Mission Control**
+
+Voyager اور دوسری spacecraft کی mission timeline، distance اور historical journey کو follow کرو۔
+
+[First Images From James Webb Telescope Released By NASA - WCCB Charlotte](https://images.openai.com/static-rsc-4/S105rn-AFyqTMsRFMfrJeMLTblL241m61cwBCHhjpypllJK0gdTdNboCp6_CzgjEl9T32wMdAJz6V8fDFk2WMSHL5Q_IMcqMdXPWTpIearWbntP78ibJ66sasFK49kIT38S6bYa9r3fm294q9Oqf5gXwMoSeeL8olVP1UczBe2g?purpose=inline)
+
+**Real Telescope Gallery**
+
+NASA اور دوسری observatories کی حقیقی astronomical images کو ان کی scientific information کے ساتھ دیکھو۔
+
+# **5. ایک بہت اہم تکنیکی فیصلہ**
+
+میں چاہتا ہوں کہ تم اس پروجیکٹ میں تین مختلف rendering systems کو ایک دوسرے کے ساتھ استعمال کرو:
+
+[Andrew Campbell](https://images.openai.com/static-rsc-4/FD0EBRJ55KAKp4_MetIV7iCViJbB6PVlL1wFGBz0SRX4e-QPPVe-0osMH6_As35sentiAv4QZcCOXxgI4oidoEJsoxJ5WwkiI5cy1iMq4gyJEiZAdShsFi4aK7wYuj9GqbhyjVHUMtn_EUNYGCHtkUjqWYDS_sQe3XMNix3IbAw?purpose=inline)
+
+**Three.js**
+
+Universe، galaxies، stars، solar systems، black holes اور 3D simulations۔
+
+[CesiumJS: A 3D Globe Visualization Library](https://images.openai.com/static-rsc-4/5eNgkIsdXehf1BBH2TJN85_xpYOW9UJH7tk227KZersua9fZFPegVnijTQe58ZXXBf9uDQqu0XHZY-LOmeoPM38np9krx_tpiqshzM9cXyaqXRP40jt0XfTE_bwZhHppwA0yc3lUPpXI0XLLfu_T--yNx3O9hyvgf7qV4m7H9GQ?purpose=inline)
+
+**CesiumJS**
+
+Earth، geographic navigation، satellite imagery، terrain اور measurements۔
+
+[The Entrance to Mawrth Vallis | NASA Jet Propulsion Laboratory (JPL)](https://images.openai.com/static-rsc-4/VgmZITZdbHIhA2x9QKS58HC-g55l45WG9w95Q_2NNEVfjSzn-4VSM_BSJWUgJvLRhzPXovFMxwS7LnJoGuOnmlDrfvPxS9WkG55j03ogLcHhyY1r0d0idb9ze9HpHwJ4a5VSTlDjRnVfvf5SOEQ-fsMQYWRezwXp40nMF2-F6sg?purpose=inline)
+
+**Scientific Data Engine**
+
+NASA، JPL، ESA اور دوسرے معتبر ذرائع سے حقیقی astronomical data اور calculations۔
+
+ایک ہی 3D engine پر پوری ویب سائٹ بنانے کی بجائے یہ hybrid architecture زیادہ مناسب ہے۔
+
+**حقیقت پسندانہ بات:** اس منصوبے کی تمام چیزیں ایک ساتھ مکمل کرنا بہت بڑا engineering project ہے۔ خاص طور پر پوری زمین کی high-resolution imagery، پورے universe کی مسلسل navigation اور live spacecraft tracking کے لیے datasets، APIs، internet bandwidth اور rendering resources درکار ہوں گے۔ اس لیے پہلے مضبوط بنیادی نظام بنانا اور پھر modules شامل کرنا بہترین راستہ ہے۔
+
+## **اب میری تجویز**
+
+ہم اس ویب سائٹ کو تین بڑے حصوں میں بنائیں:
+
+1. **Universe Engine:** جہاں تم پورے universe سے zoom کرتے ہوئے galaxies، solar systems اور planets تک پہنچو۔
+2. **Planetary Exploration Engine:** جہاں Earth اور Mars کی مکمل interactive surface exploration ہو۔
+3. **Scientific Simulation Engine:** جہاں black holes، wormholes، satellites، spacecraft اور physics calculations ہوں۔
+
+میری رائے میں پہلے Universe Engine اور Earth Explorer کو انتہائی اعلیٰ معیار پر مکمل کرنا چاہیے، کیونکہ یہی پوری ویب سائٹ کی بنیاد ہوں گے۔ اس کے بعد باقی modules جوڑنا آسان ہوگا۔
